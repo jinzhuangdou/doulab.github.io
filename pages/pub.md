@@ -12,7 +12,7 @@ Preprint
 
 2026
 
-* [Somatic variant detection in normal tissues from single-cell sequencing data.]() <br/>S, R Luo, Z Wang, J Dou, K Chen, R Chen. **Cell Systems** (AIP).
+* [Somatic variant detection in normal tissues from single-cell sequencing data.](https://www.biorxiv.org/content/10.64898/2026.06.10.731451v1.full) <br/>S, R Luo, Z Wang, J Dou, S Bhamidipati, D Kalra, C Grochowski, H Doddapaneni, R Gibbs, K Chen, R Chen, the Somatic Mosaicism across Human Tissues Network. **Cell Systems** (AIP).
 
 
 ------------------------------------------------------------------------------------------------------------
